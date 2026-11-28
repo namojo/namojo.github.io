@@ -202,3 +202,5 @@
 | covers/walmart-agent-gateway-account-profile.jpg | 월마트 슈퍼센터 매장 외관(플로리다주 스튜어트) | Wikimedia Commons "Walmart Supercenter - Stuart, FL.jpg" — FLGALine1999 | CC0 |
 | covers/android-developer-verification-package-registry.jpg | 구글 마운틴뷰 캠퍼스의 안드로이드 버전별 조형물 | Wikimedia Commons "Android Lawn Statues (12758285644).jpg" — Atomic Taco from Seattle, WA, USA | CC BY-SA 2.0 |
 | covers/tencent-dfly2-speculative-decoding-prefill.jpg | GPU 슈퍼컴퓨터 TSUBAME4.0의 서버 랙 | Wikimedia Commons "TSUBAME4.0 P5160979.jpg" — Fukumoto | CC BY-SA 4.0 |
+| covers/swiss-ncsc-agentic-attack-response-loop.jpg | 스위스 취리히의 변전소 | Wikimedia Commons "Power substation on Arianestrasse in Zürich.jpg" — Balise42 | CC BY 4.0 |
+| inline/swiss-ncsc-agentic-attack-response-loop-advisory.jpg | 스위스 연방 사이버보안국(NCSC) 권고문 페이지 화면 | 스위스 연방 사이버보안국(NCSC) — bacs.admin.ch/en/26-ki-agenten-1-en (2026-11-29 캡처) | 공공기관 공개 페이지 |
