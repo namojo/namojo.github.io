@@ -204,3 +204,5 @@
 | covers/tencent-dfly2-speculative-decoding-prefill.jpg | GPU 슈퍼컴퓨터 TSUBAME4.0의 서버 랙 | Wikimedia Commons "TSUBAME4.0 P5160979.jpg" — Fukumoto | CC BY-SA 4.0 |
 | covers/swiss-ncsc-agentic-attack-response-loop.jpg | 스위스 취리히의 변전소 | Wikimedia Commons "Power substation on Arianestrasse in Zürich.jpg" — Balise42 | CC BY 4.0 |
 | inline/swiss-ncsc-agentic-attack-response-loop-advisory.jpg | 스위스 연방 사이버보안국(NCSC) 권고문 페이지 화면 | 스위스 연방 사이버보안국(NCSC) — bacs.admin.ch/en/26-ki-agenten-1-en (2026-11-29 캡처) | 공공기관 공개 페이지 |
+| covers/boe-ai-financing-off-balance-sheet.jpg | 런던 스레드니들가의 영란은행 | Wikimedia Commons "The Bank of England on Threadneedle Street - geograph.org.uk - 3898549.jpg" — Steve Daniels | CC BY-SA 2.0 |
+| inline/boe-ai-financing-off-balance-sheet-fsr.jpg | 영란은행 금융안정보고서 2026년 11월호 본문(29쪽)과 각주(95쪽) 발췌 | 영란은행(Bank of England) Financial Stability Report, November 2026 — bankofengland.co.uk (PDF 30·96면 렌더) | 공공기관 공개 문서 |
