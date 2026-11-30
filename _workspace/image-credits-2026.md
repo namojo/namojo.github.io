@@ -206,3 +206,6 @@
 | inline/swiss-ncsc-agentic-attack-response-loop-advisory.jpg | 스위스 연방 사이버보안국(NCSC) 권고문 페이지 화면 | 스위스 연방 사이버보안국(NCSC) — bacs.admin.ch/en/26-ki-agenten-1-en (2026-11-29 캡처) | 공공기관 공개 페이지 |
 | covers/boe-ai-financing-off-balance-sheet.jpg | 런던 스레드니들가의 영란은행 | Wikimedia Commons "The Bank of England on Threadneedle Street - geograph.org.uk - 3898549.jpg" — Steve Daniels | CC BY-SA 2.0 |
 | inline/boe-ai-financing-off-balance-sheet-fsr.jpg | 영란은행 금융안정보고서 2026년 11월호 본문(29쪽)과 각주(95쪽) 발췌 | 영란은행(Bank of England) Financial Stability Report, November 2026 — bankofengland.co.uk (PDF 30·96면 렌더) | 공공기관 공개 문서 |
+| covers/aisi-monitor-miss-rate-attack-policy.jpg | 미국 국가안보국(NSA) 국가보안운영센터(NSOC) 상황실, 2012 | Wikimedia Commons "NSOC-2012.jpg" — Unknown photographer | Public domain |
+| inline/aisi-monitor-miss-rate-attack-policy-methods.jpg | 네 가지 공격 생성 방식별 감시자 미탐율(Figure 1) | 영국 AI보안연구소(UK AI Security Institute) — aisi.gov.uk 블로그 "Attack policy selection can make monitor evaluations misleading" (2026-11-23) | 공공기관 공개 문서 |
+| inline/aisi-monitor-miss-rate-attack-policy-optimisation.jpg | 최적화 수준별 미탐율 곡선(Figure 2) | 영국 AI보안연구소(UK AI Security Institute) — aisi.gov.uk 블로그 "Attack policy selection can make monitor evaluations misleading" (2026-11-23) | 공공기관 공개 문서 |
