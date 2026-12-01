@@ -209,3 +209,4 @@
 | covers/aisi-monitor-miss-rate-attack-policy.jpg | 미국 국가안보국(NSA) 국가보안운영센터(NSOC) 상황실, 2012 | Wikimedia Commons "NSOC-2012.jpg" — Unknown photographer | Public domain |
 | inline/aisi-monitor-miss-rate-attack-policy-methods.jpg | 네 가지 공격 생성 방식별 감시자 미탐율(Figure 1) | 영국 AI보안연구소(UK AI Security Institute) — aisi.gov.uk 블로그 "Attack policy selection can make monitor evaluations misleading" (2026-11-23) | 공공기관 공개 문서 |
 | inline/aisi-monitor-miss-rate-attack-policy-optimisation.jpg | 최적화 수준별 미탐율 곡선(Figure 2) | 영국 AI보안연구소(UK AI Security Institute) — aisi.gov.uk 블로그 "Attack policy selection can make monitor evaluations misleading" (2026-11-23) | 공공기관 공개 문서 |
+| covers/anthropic-lattice-quantum-two-axes.jpg | IBM Quantum System One | Wikimedia Commons "IBM Quantum System One.jpg" — OJB Quantum | CC BY 4.0 |
