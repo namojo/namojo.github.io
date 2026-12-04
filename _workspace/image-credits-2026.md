@@ -214,3 +214,5 @@
 | inline/migration-assistant-offboarding-blind-spot-restore.jpg | 타임머신으로 맥북에어를 복원하는 화면(외장 디스크 연결) | Wikimedia Commons "Time Machine recovering on MacBook Air 20191017.jpg" — bangdoll | CC BY-SA 2.0 |
 | covers/aws-ai-factories-zero-operator-access.jpg | 서버 랙 앞에서 작업하는 기술자 | Wikimedia Commons "Technician with laptop working on server rack at NERSC.jpg" — Derrick Coetzee from Berkeley, CA, USA | CC0 |
 | inline/aws-ai-factories-zero-operator-access-floor.jpg | 비어 있는 데이터센터 플로어 | Wikimedia Commons "Datacenter Empty Floor (22166545884).jpg" — Carl Lender from Sunrise, USA | CC BY 2.0 |
+| covers/deepseek-open-weight-release-tiers.jpg | DeepSeek 로고 | Wikimedia Commons — RoadMaster19 | CC BY 4.0 |
+| inline/deepseek-open-weight-release-tiers-transparency.jpg | 딥시크 투명성 센터 화면(2026-12-05 직접 캡처) | deepseek.com 투명성 센터 | 화면 캡처 |
