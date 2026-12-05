@@ -216,3 +216,5 @@
 | inline/aws-ai-factories-zero-operator-access-floor.jpg | 비어 있는 데이터센터 플로어 | Wikimedia Commons "Datacenter Empty Floor (22166545884).jpg" — Carl Lender from Sunrise, USA | CC BY 2.0 |
 | covers/deepseek-open-weight-release-tiers.jpg | DeepSeek 로고 | Wikimedia Commons — RoadMaster19 | CC BY 4.0 |
 | inline/deepseek-open-weight-release-tiers-transparency.jpg | 딥시크 투명성 센터 화면(2026-12-05 직접 캡처) | deepseek.com 투명성 센터 | 화면 캡처 |
+| covers/france-deepfake-election-annulled.jpg | 프랑스 국사원(Conseil d'État)이 들어선 팔레루아얄 | Wikimedia Commons "Place du Palais-Royal Conseil d'Etat 2009.jpg" — Nicolas Richoffer | CC BY-SA 4.0 |
+| inline/france-deepfake-election-annulled-vars.jpg | 바르(Vars) 생마르슬랭 마을, 오트잘프 | Wikimedia Commons "Vars saint marcelin.JPG" — Gargantua | CC BY-SA 3.0 |
