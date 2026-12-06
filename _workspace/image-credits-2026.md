@@ -218,3 +218,5 @@
 | inline/deepseek-open-weight-release-tiers-transparency.jpg | 딥시크 투명성 센터 화면(2026-12-05 직접 캡처) | deepseek.com 투명성 센터 | 화면 캡처 |
 | covers/france-deepfake-election-annulled.jpg | 프랑스 국사원(Conseil d'État)이 들어선 팔레루아얄 | Wikimedia Commons "Place du Palais-Royal Conseil d'Etat 2009.jpg" — Nicolas Richoffer | CC BY-SA 4.0 |
 | inline/france-deepfake-election-annulled-vars.jpg | 바르(Vars) 생마르슬랭 마을, 오트잘프 | Wikimedia Commons "Vars saint marcelin.JPG" — Gargantua | CC BY-SA 3.0 |
+| covers/mmlu-answer-key-shared-errors.jpg | 다지선다 시험의 OMR 답안지 | Wikimedia Commons "Scantron form 815-E Half Testing Sheet.png" — Lexilovescaffeine | CC0 |
+| inline/mmlu-answer-key-shared-errors-arxiv.jpg | arXiv:2612.02380 초록 페이지(2026-12-07 직접 캡처) | arXiv | 화면 캡처 |
