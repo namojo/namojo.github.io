@@ -220,3 +220,4 @@
 | inline/france-deepfake-election-annulled-vars.jpg | 바르(Vars) 생마르슬랭 마을, 오트잘프 | Wikimedia Commons "Vars saint marcelin.JPG" — Gargantua | CC BY-SA 3.0 |
 | covers/mmlu-answer-key-shared-errors.jpg | 다지선다 시험의 OMR 답안지 | Wikimedia Commons "Scantron form 815-E Half Testing Sheet.png" — Lexilovescaffeine | CC0 |
 | inline/mmlu-answer-key-shared-errors-arxiv.jpg | arXiv:2612.02380 초록 페이지(2026-12-07 직접 캡처) | arXiv | 화면 캡처 |
+| covers/arc-agi-2-grand-prize-verifier.jpg | 데이터센터의 GPU 클러스터 | Wikimedia Commons "CSIRO ScienceImage 11313 The CSIRO GPU cluster at the data centre.jpg" — division, CSIRO | CC BY 3.0 |
