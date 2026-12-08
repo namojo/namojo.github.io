@@ -221,3 +221,4 @@
 | covers/mmlu-answer-key-shared-errors.jpg | 다지선다 시험의 OMR 답안지 | Wikimedia Commons "Scantron form 815-E Half Testing Sheet.png" — Lexilovescaffeine | CC0 |
 | inline/mmlu-answer-key-shared-errors-arxiv.jpg | arXiv:2612.02380 초록 페이지(2026-12-07 직접 캡처) | arXiv | 화면 캡처 |
 | covers/arc-agi-2-grand-prize-verifier.jpg | 데이터센터의 GPU 클러스터 | Wikimedia Commons "CSIRO ScienceImage 11313 The CSIRO GPU cluster at the data centre.jpg" — division, CSIRO | CC BY 3.0 |
+| covers/youtube-ai-music-pro-rata-pool.jpg | 녹음 스튜디오의 믹싱 콘솔 (Jackpot! Recording Studio, 포틀랜드) | Wikimedia Commons "Larry Crane mixing on Rupert Neve Designs 5088 console, Jackpot! Recording Studio (Portland, Oregon).jpg" — VACANT FEVER | CC BY-SA 2.0 |
