@@ -1,6 +1,7 @@
 -- /ccaf-exam 기기 간 동기화 (Supabase SQL Editor에서 한 번 실행)
 -- 페이지는 동기화 코드의 SHA-256 해시만 키로 보내고, 별표·푼 기록(JSON)만 저장한다.
 -- anon은 테이블에 직접 접근할 수 없고(RLS on, 정책 없음) 아래 두 함수로만 읽고 쓴다.
+-- ⚠ 일부만 선택해 실행하지 말고 전체를 한 번에 실행할 것(다시 실행해도 안전).
 
 create table if not exists public.ccaf_progress (
   key_hash   text primary key check (key_hash ~ '^[0-9a-f]{64}$'),
@@ -37,5 +38,10 @@ begin
 end;
 $$;
 
-revoke all on function public.ccaf_get(text), public.ccaf_put(text, jsonb) from public;
-grant execute on function public.ccaf_get(text), public.ccaf_put(text, jsonb) to anon;
+revoke all on function public.ccaf_get(text) from public;
+revoke all on function public.ccaf_put(text, jsonb) from public;
+grant execute on function public.ccaf_get(text) to anon;
+grant execute on function public.ccaf_put(text, jsonb) to anon;
+
+-- 확인: 두 줄(ccaf_get, ccaf_put)이 나오면 완료
+select proname from pg_proc where proname in ('ccaf_get', 'ccaf_put');
