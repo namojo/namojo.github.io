@@ -57,6 +57,22 @@ button{font:inherit;color:inherit}
 .search svg{position:absolute;left:10px;top:50%;width:15px;height:15px;transform:translateY(-50%);stroke:var(--ink-4);fill:none;stroke-width:2}
 .icon{border:1px solid var(--line);background:var(--bg-soft);border-radius:10px;width:34px;height:34px;display:inline-grid;place-items:center;cursor:pointer}
 .icon svg{width:17px;height:17px;stroke:var(--ink-2);fill:none;stroke-width:1.8}
+.sync{position:relative}.sync i{position:absolute;top:5px;right:5px;width:7px;height:7px;border-radius:50%;background:transparent}
+.sync[data-state=ok] i{background:var(--ok)}.sync[data-state=err] i{background:var(--bad)}.sync[data-state=busy] i{background:var(--star)}
+dialog#syncdlg{border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;background:var(--bg-soft);color:var(--ink);width:min(520px,calc(100vw - 28px));max-height:calc(100vh - 40px);box-shadow:0 20px 60px rgba(0,0,0,.25)}
+dialog#syncdlg::backdrop{background:rgba(0,0,0,.35);backdrop-filter:blur(2px)}
+.sy-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}.sy-head h2{margin:0;font-size:19px}
+.sy-lede{color:var(--ink-3);font-size:14px;margin:0 0 14px}.sy-lede span{color:var(--ink-2);font-weight:600}
+.sy-box{border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:12px;background:var(--bg)}
+.sy-box h3{margin:0 0 6px;font-size:15px;display:flex;align-items:center;gap:8px}.sy-box p{margin:0 0 10px;font-size:14px;color:var(--ink-2)}
+.sy-tag{font-size:11px;font-weight:700;color:var(--warm);background:var(--warm-bg);border:1px solid var(--warm-line);border-radius:999px;padding:0 7px}
+.sy-join{display:flex;gap:8px;margin-top:10px}.sy-join input{flex:1;min-width:0;border:1px solid var(--line);background:var(--bg-soft);color:var(--ink);border-radius:10px;padding:8px 12px;font:inherit;font-size:15px;font-family:var(--mono)}
+.sy-codeline{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.sy-codeline code{font-size:17px;letter-spacing:.04em;padding:4px 10px}
+.sy-status{font-size:13px!important;font-weight:600}.sy-status.ok{color:var(--ok)!important}.sy-status.err{color:var(--bad)!important}.sy-status.busy{color:var(--ink-3)!important}
+.sy-note{font-size:12.5px!important;color:var(--ink-3)!important}.sy-row{display:flex;gap:8px;flex-wrap:wrap;margin:0!important}
+.btn{border:0;cursor:pointer}.btn.ghost{background:var(--bg-soft);color:var(--ink);border:1px solid var(--line)}.btn.sm{font-size:13px;padding:6px 12px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:50;max-width:calc(100vw - 32px)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
 .score{font-size:12.5px;color:var(--ink-3);white-space:nowrap;display:none}
 body.study .score{display:inline}
 .score b{color:var(--ink)}.score button{border:0;background:none;color:var(--warm);cursor:pointer;padding:0 0 0 4px;font-size:12.5px}
@@ -195,6 +211,7 @@ body.study .q .answer{display:block!important}}
 <div class="seg" data-seg="lang" role="group" aria-label="언어"><button type="button" data-v="both">원문+번역</button><button type="button" data-v="ko">번역</button><button type="button" data-v="en">원문</button></div>
 <div class="seg" data-seg="filter" role="group" aria-label="필터"><button type="button" data-v="all">전체</button><button type="button" data-v="wrong">내 오답</button><button type="button" data-v="star">별표</button><button type="button" data-v="todo">안 푼 문제</button></div>
 <div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="검색 · 문항 번호 (예: 128, hook)" aria-label="검색"></div>
+<button class="icon sync" id="syncbtn" type="button" aria-label="기기 간 동기화" title="기기 간 동기화" data-state="off"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.3 4.9L20 16"/><path d="M20 20v-4h-4"/></svg><i></i></button>
 <button class="icon" id="theme" type="button" aria-label="라이트/다크 전환"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
 </div></div>
 <div class="chipbar"><div class="wrap"><nav class="chips" aria-label="시나리오"><a href="#s1" data-sec="s1">1. CI/CD 파이프라인 통합</a><a href="#s2" data-sec="s2">2. Claude Code 코드 생성</a><a href="#s3" data-sec="s3">3. 콘텐츠 모더레이션·분류 시스템</a><a href="#s4" data-sec="s4">4. 고객 지원 해결 에이전트</a><a href="#s5" data-sec="s5">5. 개발자 생산성 도구</a><a href="#s6" data-sec="s6">6. 연합 쿼리 기반 엔터프라이즈 데이터 플랫폼</a><a href="#s7" data-sec="s7">7. 멀티에이전트 대규모 코드베이스 리팩터링</a><a href="#s8" data-sec="s8">8. 멀티에이전트 리서치 시스템</a><a href="#s9" data-sec="s9">9. 구조화 데이터 추출 파이프라인</a><a href="#s10" data-sec="s10">10. 기술 문서 유지보수 시스템</a></nav></div></div>
@@ -1548,6 +1565,24 @@ body.study .q .answer{display:block!important}}
 </main>
 </div>
 
+<dialog id="syncdlg" aria-labelledby="sy-title">
+<div class="sy-head"><h2 id="sy-title">기기 간 동기화</h2><button class="icon" id="sy-close" type="button" aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<p class="sy-lede">별표와 푼 기록을 다른 기기와 맞춥니다. 언어·테마 같은 화면 설정은 기기마다 따로 둡니다. <span id="sy-count"></span></p>
+<section class="sy-box"><h3>동기화 코드 <span class="sy-tag">자동</span></h3>
+<div id="sy-off"><p>한 기기에서 코드를 만들고, 다른 기기에서 같은 코드를 입력하면 그 뒤로는 자동으로 맞춰집니다. 처음 연결할 때 두 기기의 기록은 합쳐집니다.</p>
+<button class="btn" id="sy-new" type="button">새 코드 만들기</button>
+<div class="sy-join"><input id="sy-input" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="다른 기기에서 만든 코드 입력"><button class="btn ghost" id="sy-join" type="button">연결</button></div></div>
+<div id="sy-on" hidden><p class="sy-codeline"><code id="sy-code"></code><button class="btn ghost sm" id="sy-copy" type="button">코드 복사</button></p>
+<p id="sy-status" class="sy-status"></p>
+<p class="sy-note">다른 기기에서 이 코드를 입력하세요. 코드를 아는 사람은 이 기록을 볼 수 있으니 공개된 곳에 올리지 마세요.</p>
+<p class="sy-row"><button class="btn ghost sm" id="sy-now" type="button">지금 맞추기</button><button class="btn ghost sm" id="sy-leave" type="button">이 기기에서 끄기</button></p></div>
+</section>
+<section class="sy-box"><h3>링크로 옮기기 <span class="sy-tag">설정 없이</span></h3>
+<p>지금 기록을 담은 링크를 만듭니다. 다른 기기에서 열면 그 기기의 기록과 합쳐집니다. 한 번만 옮길 때 편합니다.</p>
+<p class="sy-row"><button class="btn ghost" id="sy-link" type="button">링크 복사</button><button class="btn ghost" id="sy-share" type="button" hidden>공유 (AirDrop 등)</button></p>
+</section>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <footer class="foot"><div class="wrap">
 <p>문제·선택지·정답 출처: <a href="https://anthropic-ccaf-dump.onrender.com/exam/7410002" rel="noopener">CCAF Mock-up Questions</a> (실제 시험이 아닌 모의 문제). 선택지는 A~D 순으로 정렬했습니다.</p>
 <p>한글 번역과 풀이는 개인 학습용으로 새로 작성했습니다. Claude Code 기능은 버전에 따라 달라질 수 있으니 공식 문서와 함께 확인하세요.</p>
@@ -1558,9 +1593,10 @@ body.study .q .answer{display:block!important}}
 (()=>{
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const KEY='ccaf-exam-v1';
-let st={lang:'both',study:false,filter:'all',stars:[],picks:{},theme:''};
+let st={lang:'both',study:false,filter:'all',stars:[],picks:{},theme:'',rev:0};
 try{Object.assign(st,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+// data=true: 별표·푼 기록이 바뀜 → rev 갱신 + 동기화 예약. 화면 설정(언어·테마 등)은 기기별로만 저장
+const save=(data)=>{if(data){st.rev=Date.now();if(window.__sync)window.__sync.schedule()}try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const body=document.body,root=document.documentElement;
 const qs=$$('.q'),secs=$$('.sec'),qsecs=secs.filter(s=>s.id!=='overview');
 const text=new Map(qs.map(q=>[q,q.textContent.toLowerCase()]));
@@ -1609,7 +1645,7 @@ $$('[data-seg] button').forEach(b=>b.addEventListener('click',()=>{
   const name=b.parentElement.dataset.seg;st[name]=b.dataset.v;save();apply();
 }));
 $('#study').addEventListener('change',e=>{st.study=e.target.checked;save();apply()});
-$('#reset').addEventListener('click',()=>{if(confirm('푼 기록을 모두 지울까요?')){st.picks={};save();apply()}});
+$('#reset').addEventListener('click',()=>{if(confirm('푼 기록을 모두 지울까요?')){st.picks={};save(true);apply()}});
 $('#theme').addEventListener('click',()=>{
   const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
   st.theme=dark?'light':'dark';save();applyTheme();
@@ -1618,11 +1654,11 @@ let tm;$('#q').addEventListener('input',e=>{clearTimeout(tm);tm=setTimeout(()=>{
 
 document.addEventListener('click',e=>{
   const star=e.target.closest('.star');
-  if(star){const n=+star.closest('.q').dataset.no;const i=st.stars.indexOf(n);i<0?st.stars.push(n):st.stars.splice(i,1);save();applyStars();if(st.filter==='star')filter();return}
-  if(e.target.closest('.show')){const q=e.target.closest('.q');st.picks[q.dataset.no]={l:'',ok:false};save();paint(q);return}
+  if(star){const n=+star.closest('.q').dataset.no;const i=st.stars.indexOf(n);i<0?st.stars.push(n):st.stars.splice(i,1);save(true);applyStars();if(st.filter==='star')filter();return}
+  if(e.target.closest('.show')){const q=e.target.closest('.q');st.picks[q.dataset.no]={l:'',ok:false};save(true);paint(q);return}
   const opt=e.target.closest('.opt');
   if(opt&&body.classList.contains('study')){const q=opt.closest('.q');if(q.classList.contains('revealed'))return;
-    const ans=$('.ans b',q).textContent;st.picks[q.dataset.no]={l:opt.dataset.l,ok:opt.dataset.l===ans};save();paint(q);score();return}
+    const ans=$('.ans b',q).textContent;st.picks[q.dataset.no]={l:opt.dataset.l,ok:opt.dataset.l===ans};save(true);paint(q);score();return}
   const a=e.target.closest('a[href^="#"]');
   if(a){const id=a.getAttribute('href').slice(1);const el=document.getElementById(id);
     if(el&&(el.classList.contains('hide')||el.closest('.sec.hide'))){st.filter='all';term='';$('#q').value='';save();apply()}}
@@ -1639,6 +1675,106 @@ setTop();addEventListener('resize',setTop);
 const topBtn=$('.top');addEventListener('scroll',()=>topBtn.classList.toggle('on',scrollY>900),{passive:true});
 topBtn.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
 apply();
+
+// ---------------------------------------------------------------- 기기 간 동기화
+// ① 링크로 옮기기: 서버 없이 #import=… 링크에 별표·푼 기록을 담아 다른 기기에서 열면 합친다.
+// ② 동기화 코드: Supabase RPC(ccaf_get/ccaf_put)에 코드의 SHA-256만 키로 저장. 마지막에 바뀐 쪽(rev)이 이긴다.
+const SB={url:'https://hagbjrkazryxxxpaupdo.supabase.co',key:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhhZ2JqcmthenJ5eHh4cGF1cGRvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODIyMDY2NDMsImV4cCI6MjA5Nzc4MjY0M30.LaKlTNdy2L-1iZ71GzbcODx9sj9Ru6avBKB9eu_nO0E'};
+const SKEY='ccaf-exam-sync';
+let sync={code:'',at:0};try{Object.assign(sync,JSON.parse(localStorage.getItem(SKEY)||'{}'))}catch(e){}
+const saveSync=()=>{try{localStorage.setItem(SKEY,JSON.stringify(sync))}catch(e){}};
+let sstate='off',smsg='',pending=false,timer=null,busy=false;
+const norm=c=>(c||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+const pretty=c=>norm(c).replace(/(.{4})(?=.)/g,'$1-');
+function newCode(){const A='abcdefghjkmnpqrstuvwxyz23456789',r=new Uint32Array(16);crypto.getRandomValues(r);return pretty([...r].map(x=>A[x%A.length]).join(''))}
+async function keyOf(code){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('ccaf-exam:'+norm(code)));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+async function rpc(fn,body,keepalive){
+  const r=await fetch(SB.url+'/rest/v1/rpc/'+fn,{method:'POST',keepalive:!!keepalive,headers:{apikey:SB.key,Authorization:'Bearer '+SB.key,'Content-Type':'application/json'},body:JSON.stringify(body)});
+  if(!r.ok){const e=new Error('HTTP '+r.status);e.status=r.status;throw e}
+  const t=await r.text();return t?JSON.parse(t):null;
+}
+const pack=()=>({stars:[...st.stars],picks:st.picks,rev:st.rev||0});
+function hasData(d){return d&&((d.stars&&d.stars.length)||(d.picks&&Object.keys(d.picks).length))}
+function merge(a,b){ // 합집합. 같은 문항의 푼 기록은 a 우선
+  const stars=[...new Set([...(b.stars||[]),...(a.stars||[])].map(Number))].sort((x,y)=>x-y);
+  return {stars,picks:Object.assign({},b.picks||{},a.picks||{})};
+}
+function adopt(d){st.stars=(d.stars||[]).map(Number);st.picks=d.picks||{};st.rev=d.rev||Date.now();try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){};apply()}
+function setState(s,m){sstate=s;smsg=m||'';paintSync()}
+function errMsg(e){
+  if(e&&(e.status===404||e.status===400))return '서버 쪽 동기화 설정이 아직 없습니다. 링크로 옮기기를 써 주세요.';
+  return '연결하지 못했습니다. 네트워크가 돌아오면 다시 맞춥니다.';
+}
+async function pull(first){
+  if(!sync.code||busy)return;busy=true;setState('busy');
+  try{
+    const k=await keyOf(sync.code);const d=await rpc('ccaf_get',{p_key:k});
+    if(first&&hasData(d)&&hasData(pack())){ // 이 기기 기록과 서버 기록을 한 번 합친다
+      const m=merge(pack(),d);adopt({...m,rev:Date.now()});await rpc('ccaf_put',{p_key:k,p_data:pack()});
+    }else if(d&&(d.rev||0)>(st.rev||0)){adopt(d)}
+    else if(!d||(st.rev||0)>(d.rev||0)||pending){if(hasData(pack())||d)await rpc('ccaf_put',{p_key:k,p_data:pack()})}
+    pending=false;sync.at=Date.now();saveSync();setState('ok');
+  }catch(e){setState('err',errMsg(e))}finally{busy=false}
+}
+async function push(keepalive){
+  if(!sync.code)return;clearTimeout(timer);timer=null;
+  try{const k=await keyOf(sync.code);await rpc('ccaf_put',{p_key:k,p_data:pack()},keepalive);pending=false;sync.at=Date.now();saveSync();setState('ok')}
+  catch(e){pending=true;setState('err',errMsg(e))}
+}
+window.__sync={schedule(){if(!sync.code)return;pending=true;clearTimeout(timer);timer=setTimeout(()=>push(),1200)}};
+addEventListener('pagehide',()=>{if(pending&&sync.code)push(true)});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')pull()});
+addEventListener('online',()=>pull());
+
+// 링크로 옮기기
+const b64e=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const b64d=t=>JSON.parse(decodeURIComponent(escape(atob(t.replace(/-/g,'+').replace(/_/g,'/')))));
+function exportLink(){
+  const p=Object.entries(st.picks).map(([n,v])=>n+(v.l||'-')+(v.ok?1:0)).join(',');
+  return location.origin+location.pathname+'#import='+b64e({s:st.stars,p});
+}
+function importFrom(hash){
+  try{
+    const o=b64d(hash.slice(8));const picks={};
+    (o.p||'').split(',').filter(Boolean).forEach(x=>{const m=x.match(/^(\d+)([A-D-])([01])$/);if(m)picks[m[1]]={l:m[2]==='-'?'':m[2],ok:m[3]==='1'}});
+    const before=st.stars.length+Object.keys(st.picks).length;
+    const m=merge(pack(),{stars:o.s||[],picks});st.stars=m.stars;st.picks=m.picks;save(true);apply();
+    const added=st.stars.length+Object.keys(st.picks).length-before;
+    toast(added>0?`다른 기기의 기록을 합쳤습니다 (새로 ${added}건)`:'이미 같은 기록이 있습니다');
+  }catch(e){toast('링크를 읽지 못했습니다')}
+  history.replaceState(null,'',location.pathname+location.search);
+}
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),3200)}
+
+// 패널
+const dlg=$('#syncdlg');
+function paintSync(){
+  $('#syncbtn').dataset.state=sync.code?sstate:'off';
+  const on=!!sync.code;$('#sy-on').hidden=!on;$('#sy-off').hidden=on;
+  if(on){$('#sy-code').textContent=pretty(sync.code);
+    const t=sync.at?new Date(sync.at).toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit'}):'';
+    $('#sy-status').textContent=sstate==='busy'?'맞추는 중…':sstate==='err'?smsg:sstate==='ok'?`동기화됨 · ${t}`:'';
+    $('#sy-status').className='sy-status '+sstate;}
+  $('#sy-count').textContent=`별표 ${st.stars.length}개 · 푼 문제 ${Object.values(st.picks).filter(x=>x.l).length}개`;
+}
+async function copy(t,btn){try{await navigator.clipboard.writeText(t);const o=btn.textContent;btn.textContent='복사됨';setTimeout(()=>btn.textContent=o,1500)}catch(e){prompt('복사해서 쓰세요',t)}}
+$('#syncbtn').addEventListener('click',()=>{paintSync();dlg.showModal()});
+$('#sy-close').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+$('#sy-new').addEventListener('click',()=>{sync.code=norm(newCode());sync.at=0;saveSync();pull(true)});
+$('#sy-join').addEventListener('click',()=>{const c=norm($('#sy-input').value);if(c.length<8){$('#sy-input').focus();toast('코드를 8자 이상 입력하세요');return}
+  sync.code=c;sync.at=0;saveSync();$('#sy-input').value='';pull(true)});
+$('#sy-input').addEventListener('keydown',e=>{if(e.key==='Enter')$('#sy-join').click()});
+$('#sy-copy').addEventListener('click',e=>copy(pretty(sync.code),e.target));
+$('#sy-now').addEventListener('click',()=>pull());
+$('#sy-leave').addEventListener('click',()=>{if(confirm('이 기기의 자동 동기화를 끌까요? 기록은 이 기기에 그대로 남습니다.')){sync={code:'',at:0};saveSync();setState('off')}});
+$('#sy-link').addEventListener('click',e=>copy(exportLink(),e.target));
+if(navigator.share)$('#sy-share').hidden=false;
+$('#sy-share').addEventListener('click',()=>navigator.share({title:'CCAF 학습 기록',url:exportLink()}).catch(()=>{}));
+
+if(location.hash.startsWith('#import='))importFrom(location.hash);
+addEventListener('hashchange',()=>{if(location.hash.startsWith('#import='))importFrom(location.hash)});
+paintSync();if(sync.code)pull();
 })();
 </script>
 </body>
