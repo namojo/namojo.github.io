@@ -223,3 +223,4 @@
 | covers/arc-agi-2-grand-prize-verifier.jpg | 데이터센터의 GPU 클러스터 | Wikimedia Commons "CSIRO ScienceImage 11313 The CSIRO GPU cluster at the data centre.jpg" — division, CSIRO | CC BY 3.0 |
 | covers/youtube-ai-music-pro-rata-pool.jpg | 녹음 스튜디오의 믹싱 콘솔 (Jackpot! Recording Studio, 포틀랜드) | Wikimedia Commons "Larry Crane mixing on Rupert Neve Designs 5088 console, Jackpot! Recording Studio (Portland, Oregon).jpg" — VACANT FEVER | CC BY-SA 2.0 |
 | covers/coding-agent-backup-skill-injection.jpg | 팔로알토네트웍스 본사 (캘리포니아 산타클라라) | Wikimedia Commons "Palo Alto Networks Headquarters South Side 2018.jpg" — Namaste jinx | CC BY-SA 4.0 |
+| covers/whatsapp-ai-agent-two-doors.jpg | 런던 카나리워프 캐벗 스퀘어 (영국 경쟁시장청 소재지) | Wikimedia Commons "Cabot Square, Canary Wharf - June 2008.jpg" — Diliff | CC BY-SA 3.0 |
