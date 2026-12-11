@@ -225,3 +225,4 @@
 | covers/coding-agent-backup-skill-injection.jpg | 팔로알토네트웍스 본사 (캘리포니아 산타클라라) | Wikimedia Commons "Palo Alto Networks Headquarters South Side 2018.jpg" — Namaste jinx | CC BY-SA 4.0 |
 | covers/whatsapp-ai-agent-two-doors.jpg | 런던 카나리워프 캐벗 스퀘어 (영국 경쟁시장청 소재지) | Wikimedia Commons "Cabot Square, Canary Wharf - June 2008.jpg" — Diliff | CC BY-SA 3.0 |
 | covers/orjson-unpatched-key-cache.jpg | 화면에 띄운 파이썬 코드 | Wikimedia Commons "Screen-python-code-matplotlib-physics-simulation.jpg" — MikeRun | CC BY-SA 4.0 |
+| inline/orjson-unpatched-key-cache-hash.jpg | 해시 충돌 도해 (서로 다른 키가 같은 버킷으로) | Wikimedia Commons "Hash table 4 1 1 0 0 1 0 LL.svg" — Jorge Stolfi | Public domain |
