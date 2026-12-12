@@ -226,3 +226,5 @@
 | covers/whatsapp-ai-agent-two-doors.jpg | 런던 카나리워프 캐벗 스퀘어 (영국 경쟁시장청 소재지) | Wikimedia Commons "Cabot Square, Canary Wharf - June 2008.jpg" — Diliff | CC BY-SA 3.0 |
 | covers/orjson-unpatched-key-cache.jpg | 화면에 띄운 파이썬 코드 | Wikimedia Commons "Screen-python-code-matplotlib-physics-simulation.jpg" — MikeRun | CC BY-SA 4.0 |
 | inline/orjson-unpatched-key-cache-hash.jpg | 해시 충돌 도해 (서로 다른 키가 같은 버킷으로) | Wikimedia Commons "Hash table 4 1 1 0 0 1 0 LL.svg" — Jorge Stolfi | Public domain |
+| covers/amd-moat-cuda-port-warp-width.jpg | AMD Radeon RX 7900 XTX (RDNA 3, wave32) | Wikimedia Commons "Sapphire AMD Radeon RX 7900 XTX.jpg" — Geni | CC BY-SA 4.0 |
+| inline/amd-moat-cuda-port-warp-width-frontier.jpg | 오크리지 국립연구소의 프런티어 슈퍼컴퓨터 (AMD Instinct MI250X, wave64) | Wikimedia Commons "Frontier supercomputer (15).jpg" — Oak Ridge National Laboratory | CC BY 2.0 |
