@@ -229,3 +229,5 @@
 | covers/amd-moat-cuda-port-warp-width.jpg | AMD Radeon RX 7900 XTX (RDNA 3, wave32) | Wikimedia Commons "Sapphire AMD Radeon RX 7900 XTX.jpg" — Geni | CC BY-SA 4.0 |
 | inline/amd-moat-cuda-port-warp-width-frontier.jpg | 오크리지 국립연구소의 프런티어 슈퍼컴퓨터 (AMD Instinct MI250X, wave64) | Wikimedia Commons "Frontier supercomputer (15).jpg" — Oak Ridge National Laboratory | CC BY 2.0 |
 | covers/nvidia-vera-rubin-retained-title.jpg | 미국 의회의사당 서편 | Wikimedia Commons "United States Capitol west front edit2.jpg" — United_States_Capitol_-_west_front.jpg : Architect of the Capitol derivative work: O.J. | Public domain |
+| covers/trace-act-model-lineage-registration.jpg | 미국 연방의회 의사당 (TRACE Act 발의) | Wikimedia Commons "United States Capitol west front edit2.jpg" — United_States_Capitol_-_west_front.jpg : Architect of the Capitol derivative work: O.J. | Public domain |
+| inline/trace-act-model-lineage-registration-commerce.jpg | 미 상무부 청사(허버트 C. 후버 빌딩) | Wikimedia Commons "Herbert C. Hoover Building.jpg" — APK | CC BY-SA 4.0 |
