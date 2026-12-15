@@ -231,3 +231,5 @@
 | covers/nvidia-vera-rubin-retained-title.jpg | 미국 의회의사당 서편 | Wikimedia Commons "United States Capitol west front edit2.jpg" — United_States_Capitol_-_west_front.jpg : Architect of the Capitol derivative work: O.J. | Public domain |
 | covers/trace-act-model-lineage-registration.jpg | 미국 연방의회 의사당 (TRACE Act 발의) | Wikimedia Commons "United States Capitol west front edit2.jpg" — United_States_Capitol_-_west_front.jpg : Architect of the Capitol derivative work: O.J. | Public domain |
 | inline/trace-act-model-lineage-registration-commerce.jpg | 미 상무부 청사(허버트 C. 후버 빌딩) | Wikimedia Commons "Herbert C. Hoover Building.jpg" — APK | CC BY-SA 4.0 |
+| covers/cloudflare-cpu-agent-isolate-duty-cycle.jpg | 소켓에 장착된 서버용 CPU (AMD EPYC 7302P, Socket SP3) | Wikimedia Commons "Amd epyc 7302 socket sp3 IMGP3493 smial wp.jpg" — Rainer Knäpper (Smial) | Free Art License |
+| inline/cloudflare-cpu-agent-isolate-duty-cycle-racks.jpg | 데이터센터의 서버 랙 | Wikimedia Commons "Datacenter Server Racks (22370909788).jpg" — Carl Lender | CC BY 2.0 |
