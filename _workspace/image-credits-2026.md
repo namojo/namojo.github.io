@@ -233,3 +233,5 @@
 | inline/trace-act-model-lineage-registration-commerce.jpg | 미 상무부 청사(허버트 C. 후버 빌딩) | Wikimedia Commons "Herbert C. Hoover Building.jpg" — APK | CC BY-SA 4.0 |
 | covers/cloudflare-cpu-agent-isolate-duty-cycle.jpg | 소켓에 장착된 서버용 CPU (AMD EPYC 7302P, Socket SP3) | Wikimedia Commons "Amd epyc 7302 socket sp3 IMGP3493 smial wp.jpg" — Rainer Knäpper (Smial) | Free Art License |
 | inline/cloudflare-cpu-agent-isolate-duty-cycle-racks.jpg | 데이터센터의 서버 랙 | Wikimedia Commons "Datacenter Server Racks (22370909788).jpg" — Carl Lender | CC BY 2.0 |
+| covers/citrix-netscaler-svm-poc-patch-window.jpg | 데이터센터 랙의 네트워크 장비와 배선 | Wikimedia Commons "Datacenter-telecom.jpg" — Gregory Maxwell | GFDL 1.2 |
+| inline/citrix-netscaler-svm-poc-patch-window-hq.jpg | 캘리포니아 산타클라라의 시트릭스 사무실 | Wikimedia Commons "Citrix Santa Clara HQ 2015.png" — Citrix Systems Inc. | CC BY 3.0 |
