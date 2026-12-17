@@ -235,3 +235,5 @@
 | inline/cloudflare-cpu-agent-isolate-duty-cycle-racks.jpg | 데이터센터의 서버 랙 | Wikimedia Commons "Datacenter Server Racks (22370909788).jpg" — Carl Lender | CC BY 2.0 |
 | covers/citrix-netscaler-svm-poc-patch-window.jpg | 데이터센터 랙의 네트워크 장비와 배선 | Wikimedia Commons "Datacenter-telecom.jpg" — Gregory Maxwell | GFDL 1.2 |
 | inline/citrix-netscaler-svm-poc-patch-window-hq.jpg | 캘리포니아 산타클라라의 시트릭스 사무실 | Wikimedia Commons "Citrix Santa Clara HQ 2015.png" — Citrix Systems Inc. | CC BY 3.0 |
+| covers/google-ftc-coppa-search-off-switch.jpg | 미국 연방거래위원회 청사(워싱턴 D.C.) | Wikimedia Commons "Federal Trade Commission Building.jpg" — Carol M. Highsmith | Public domain |
+| inline/google-ftc-coppa-search-off-switch-student.jpg | 미국 메릴랜드주 공립초등학교의 컴퓨터 수업 | Wikimedia Commons "Student on computer.jpg" — woodleywonderworks | CC BY 2.0 |
