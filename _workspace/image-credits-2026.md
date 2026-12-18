@@ -237,3 +237,5 @@
 | inline/citrix-netscaler-svm-poc-patch-window-hq.jpg | 캘리포니아 산타클라라의 시트릭스 사무실 | Wikimedia Commons "Citrix Santa Clara HQ 2015.png" — Citrix Systems Inc. | CC BY 3.0 |
 | covers/google-ftc-coppa-search-off-switch.jpg | 미국 연방거래위원회 청사(워싱턴 D.C.) | Wikimedia Commons "Federal Trade Commission Building.jpg" — Carol M. Highsmith | Public domain |
 | inline/google-ftc-coppa-search-off-switch-student.jpg | 미국 메릴랜드주 공립초등학교의 컴퓨터 수업 | Wikimedia Commons "Student on computer.jpg" — woodleywonderworks | CC BY 2.0 |
+| covers/dram-hbm-price-inversion-wafer-bits.jpg | DDR5 메모리 모듈 | Wikimedia Commons "DDR5 SDRAM IMGP6304 smial wp.jpg" — Smial ( talk ) | FAL |
+| inline/dram-hbm-price-inversion-wafer-bits-wafer.jpg | 실리콘 웨이퍼 | Wikimedia Commons "Siliziumwafer.JPG" — Hebbe at German Wikipedia | Public domain |
