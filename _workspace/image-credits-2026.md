@@ -239,3 +239,4 @@
 | inline/google-ftc-coppa-search-off-switch-student.jpg | 미국 메릴랜드주 공립초등학교의 컴퓨터 수업 | Wikimedia Commons "Student on computer.jpg" — woodleywonderworks | CC BY 2.0 |
 | covers/dram-hbm-price-inversion-wafer-bits.jpg | DDR5 메모리 모듈 | Wikimedia Commons "DDR5 SDRAM IMGP6304 smial wp.jpg" — Smial ( talk ) | FAL |
 | inline/dram-hbm-price-inversion-wafer-bits-wafer.jpg | 실리콘 웨이퍼 | Wikimedia Commons "Siliziumwafer.JPG" — Hebbe at German Wikipedia | Public domain |
+| covers/faa-smart-reroute-order-vacuum.jpg | 미 FAA 항로관제센터 관제사들 | Wikimedia Commons "AirTraffic-8.jpg" — Work of the United States Federal Government under the terms of 17 U.S.C. § 105 | Public domain |
