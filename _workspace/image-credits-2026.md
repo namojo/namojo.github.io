@@ -241,3 +241,4 @@
 | inline/dram-hbm-price-inversion-wafer-bits-wafer.jpg | 실리콘 웨이퍼 | Wikimedia Commons "Siliziumwafer.JPG" — Hebbe at German Wikipedia | Public domain |
 | covers/faa-smart-reroute-order-vacuum.jpg | 미 FAA 항로관제센터 관제사들 | Wikimedia Commons "AirTraffic-8.jpg" — Work of the United States Federal Government under the terms of 17 U.S.C. § 105 | Public domain |
 | covers/carmax-ai-calls-system-of-record.jpg | 콜센터 상담 업무 현장 | Wikimedia Commons "ILRES -- Call Center.jpg" — Thomas Crépon | CC BY 4.0 |
+| covers/agent-shell-commands-endpoint-identity.jpg | 코드가 떠 있는 노트북 화면 | Pexels — Negative Space | — |
