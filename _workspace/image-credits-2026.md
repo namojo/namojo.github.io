@@ -242,3 +242,5 @@
 | covers/faa-smart-reroute-order-vacuum.jpg | 미 FAA 항로관제센터 관제사들 | Wikimedia Commons "AirTraffic-8.jpg" — Work of the United States Federal Government under the terms of 17 U.S.C. § 105 | Public domain |
 | covers/carmax-ai-calls-system-of-record.jpg | 콜센터 상담 업무 현장 | Wikimedia Commons "ILRES -- Call Center.jpg" — Thomas Crépon | CC BY 4.0 |
 | covers/agent-shell-commands-endpoint-identity.jpg | 코드가 떠 있는 노트북 화면 | Pexels — Negative Space | — |
+| covers/us-chip-export-act-presumption-remote-access.jpg | 미국 연방의사당 서쪽 | Wikimedia Commons — Architect of the Capitol | Public domain |
+| inline/us-chip-export-act-presumption-remote-access-chamber.jpg | 미국 하원 본회의장(빈 좌석) | Wikimedia Commons "United States House of Representatives chamber.jpg" | — |
