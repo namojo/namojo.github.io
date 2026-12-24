@@ -246,3 +246,5 @@
 | inline/us-chip-export-act-presumption-remote-access-chamber.jpg | 미국 하원 본회의장(빈 좌석) | Wikimedia Commons "United States House of Representatives chamber.jpg" | — |
 | covers/nvidia-material-weakness-control-environment.jpg | 미국 증권거래위원회(SEC) 본부, 워싱턴 D.C. | Wikimedia Commons "U.S. Securities and Exchange Commission headquarters.JPG" — AgnosticPreachersKid | CC BY-SA 3.0 |
 | inline/nvidia-material-weakness-control-environment-hq.jpg | 엔비디아 본사(캘리포니아 산타클라라), 본문 삽입 | Wikimedia Commons "NVIDIA Headquarters.jpg" — Coolcaesar | CC BY-SA 4.0 |
+| covers/skills-directory-install-count-audit-snapshot.jpg | 화면에 떠 있는 자바스크립트 코드 | Pexels — Jorge Jesus | — |
+| inline/skills-directory-install-count-audit-snapshot-npm.jpg | npm 스티커를 든 손, 본문 삽입 | Pexels — RealToughCandy.com | — |
