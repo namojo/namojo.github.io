@@ -248,3 +248,5 @@
 | inline/nvidia-material-weakness-control-environment-hq.jpg | 엔비디아 본사(캘리포니아 산타클라라), 본문 삽입 | Wikimedia Commons "NVIDIA Headquarters.jpg" — Coolcaesar | CC BY-SA 4.0 |
 | covers/skills-directory-install-count-audit-snapshot.jpg | 화면에 떠 있는 자바스크립트 코드 | Pexels — Jorge Jesus | — |
 | inline/skills-directory-install-count-audit-snapshot-npm.jpg | npm 스티커를 든 손, 본문 삽입 | Pexels — RealToughCandy.com | — |
+| covers/adoptium-temurin-signing-key-layers.jpg | 봉랍 인장과 인장 도구 | Pexels — Anna Tarazevich | — |
+| inline/adoptium-temurin-signing-key-layers-dc.jpg | 서버 랙이 늘어선 데이터센터 통로, 본문 삽입 | Pexels — Brett Sayles | — |
