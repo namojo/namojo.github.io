@@ -250,3 +250,5 @@
 | inline/skills-directory-install-count-audit-snapshot-npm.jpg | npm 스티커를 든 손, 본문 삽입 | Pexels — RealToughCandy.com | — |
 | covers/adoptium-temurin-signing-key-layers.jpg | 봉랍 인장과 인장 도구 | Pexels — Anna Tarazevich | — |
 | inline/adoptium-temurin-signing-key-layers-dc.jpg | 서버 랙이 늘어선 데이터센터 통로, 본문 삽입 | Pexels — Brett Sayles | — |
+| covers/ny-data-center-act-rate-class-cost-allocation.jpg | 고압 변전소 | Pexels — Robert So | — |
+| inline/ny-data-center-act-rate-class-cost-allocation-meters.jpg | 벽에 나란히 붙은 전력량계, 본문 삽입 | Pexels — Connor Scott McManus | — |
