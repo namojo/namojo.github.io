@@ -1605,9 +1605,10 @@ document.addEventListener('click',e=>{
 
 // 현재 시나리오 하이라이트
 const links=$$('.nav a[data-sec], .chips a[data-sec]');
+// 챕터 줄만 가로로 옮긴다. scrollIntoView를 쓰면 scroll-padding 때문에 페이지까지 위로 밀려 천천히 끌 때 스크롤이 막힌다
 const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){const id=en.target.id;
   links.forEach(l=>l.classList.toggle('on',l.dataset.sec===id));
-  const c=$(`.chips a[data-sec="${id}"]`);if(c)c.scrollIntoView({inline:'center',block:'nearest'})}})},{rootMargin:'-30% 0px -65% 0px'});
+  const c=$(`.chips a[data-sec="${id}"]`);if(c){const p=c.parentElement;p.scrollLeft=c.offsetLeft-p.offsetLeft-(p.clientWidth-c.offsetWidth)/2}}})},{rootMargin:'-30% 0px -65% 0px'});
 secs.forEach(s=>io.observe(s));
 function setTop(){const el=innerWidth<1024?$('.chipbar'):$('.bar');root.style.setProperty('--top',el.offsetHeight+'px')}
 setTop();addEventListener('resize',setTop);
