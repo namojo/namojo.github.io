@@ -207,6 +207,8 @@ body[data-lang=ko] .lang .tag,body[data-lang=en] .lang .tag{top:2px}
 @media print{.bar,.nav,.top,.reveal,.star{display:none!important}.layout{display:block}.q{break-inside:avoid;box-shadow:none}
 body.study .q .answer{display:block!important}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.badge.f1{background:#b93220;border-color:#b93220;color:#fff}.badge.f2{background:#f3c04f;border-color:#f3c04f;color:#3a2a00}.badge.f3{background:transparent;border:1px solid var(--ok);color:var(--ok)}
+.qh{flex-wrap:wrap}#fsel{max-width:min(100%,320px);border:1px solid var(--line);background:var(--bg-soft);color:var(--ink);border-radius:10px;padding:6px 10px;font:inherit;font-size:13px}#fsel[hidden]{display:none}
 </style>
 </head>
 <body data-lang="both">
@@ -215,7 +217,8 @@ body.study .q .answer{display:block!important}}
 <label class="tgl" title="정답과 풀이를 가리고 직접 풀어 봅니다"><input type="checkbox" id="study"> 학습 모드</label>
 <span class="score">푼 문제 <b id="sc-n">0</b> · 정답 <b id="sc-ok">0</b><button id="reset" type="button">초기화</button></span>
 <div class="seg" data-seg="lang" role="group" aria-label="언어"><button type="button" data-v="both">원문+번역</button><button type="button" data-v="ko">번역</button><button type="button" data-v="en">원문</button></div>
-<div class="seg" data-seg="filter" role="group" aria-label="필터"><button type="button" data-v="all">전체</button><button type="button" data-v="wrong">내 오답</button><button type="button" data-v="star">별표</button><button type="button" data-v="trap" title="가장 긴 선택지가 정답이 아닌 문항">길이 함정</button><button type="button" data-v="todo">안 푼 문제</button></div>
+<div class="seg" data-seg="filter" role="group" aria-label="필터"><button type="button" data-v="all">전체</button><button type="button" data-v="wrong">내 오답</button><button type="button" data-v="focus" title="중점 항목과 연결된 문항">중점</button><button type="button" data-v="star">별표</button><button type="button" data-v="trap" title="가장 긴 선택지가 정답이 아닌 문항">길이 함정</button><button type="button" data-v="todo">안 푼 문제</button></div>
+<select id="fsel" aria-label="중점 항목 고르기" hidden></select>
 <div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="검색 · 문항 번호 (예: 128, hook)" aria-label="검색"></div>
 <button class="icon sync" id="syncbtn" type="button" aria-label="기기 간 동기화" title="기기 간 동기화" data-state="off"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.3-4.9L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.3 4.9L20 16"/><path d="M20 20v-4h-4"/></svg><span>동기화</span><i></i></button>
 <button class="icon" id="theme" type="button" aria-label="라이트/다크 전환"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
@@ -1607,6 +1610,7 @@ body.study .q .answer{display:block!important}}
 <p><a href="../">CCA-F 한글 학습실</a> · <a href="../exam2/">모의고사 2</a> · <a href="/">엔지니어를 위한 이야기 공장</a> · <a href="https://github.com/namojo" rel="noopener">GitHub</a></p>
 </div></footer>
 <button class="icon top" type="button" aria-label="맨 위로"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script src="../focus.js"></script>
 <script>
 (()=>{
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -1617,6 +1621,12 @@ try{Object.assign(st,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 const save=(data)=>{if(data){st.rev=Date.now();if(window.__sync)window.__sync.schedule()}try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const body=document.body,root=document.documentElement;
 const qs=$$('.q'),secs=$$('.sec'),qsecs=secs.filter(s=>s.id!=='overview');
+// 중점 항목 표시와 골라 보기 (../focus.js)
+const FO=window.CCAF_FOCUS||[],FLV={1:'최우선',2:'중점',3:'확인'},FQ={};let fpick='';
+FO.forEach(f=>f.e1.forEach(n=>(FQ[n]=FQ[n]||[]).push(f)));
+qs.forEach(q=>(FQ[q.dataset.no]||[]).forEach(f=>{const b=document.createElement('span');b.className='badge f'+f.lv;b.textContent=FLV[f.lv]+' · '+f.t;$('.qh .sp',q).before(b)}));
+$('#fsel').innerHTML='<option value="">중점 항목 모두 ('+Object.keys(FQ).length+')</option>'+FO.filter(f=>f.e1.length).map(f=>`<option value="${f.id}">${FLV[f.lv]} · ${f.t} (${f.e1.length})</option>`).join('');
+{const p=new URLSearchParams(location.search).get('focus');if(p!==null&&FO.length){st.filter='focus';if(FO.some(f=>f.id===p))fpick=p;history.replaceState(null,'',location.pathname+location.hash)}}
 const text=new Map(qs.map(q=>[q,q.textContent.toLowerCase()]));
 
 function applyTheme(){if(st.theme)root.dataset.theme=st.theme;else delete root.dataset.theme}
@@ -1643,6 +1653,7 @@ function filter(){
   qs.forEach(q=>{
     let ok=true;
     if(st.filter==='wrong')ok=q.hasAttribute('data-wrong');
+    else if(st.filter==='focus')ok=(FQ[q.dataset.no]||[]).some(f=>!fpick||f.id===fpick);
     else if(st.filter==='star')ok=st.stars.includes(+q.dataset.no);
     else if(st.filter==='todo')ok=!st.picks[q.dataset.no];
     else if(st.filter==='trap')ok=q.hasAttribute('data-trap');
@@ -1656,13 +1667,14 @@ function filter(){
 
 function apply(){
   body.dataset.lang=st.lang;body.classList.toggle('study',st.study);
-  $('#study').checked=st.study;setSeg('lang',st.lang);setSeg('filter',st.filter);
+  $('#study').checked=st.study;setSeg('lang',st.lang);setSeg('filter',st.filter);$('#fsel').hidden=st.filter!=='focus';$('#fsel').value=fpick;
   qs.forEach(paint);applyStars();score();filter();applyTheme();
 }
 
 $$('[data-seg] button').forEach(b=>b.addEventListener('click',()=>{
   const name=b.parentElement.dataset.seg;st[name]=b.dataset.v;save();apply();
 }));
+$('#fsel').addEventListener('change',e=>{fpick=e.target.value;filter()});
 $('#study').addEventListener('change',e=>{st.study=e.target.checked;save();apply()});
 $('#reset').addEventListener('click',()=>{if(confirm('푼 기록을 모두 지울까요?')){st.picks={};save(true);apply()}});
 $('#theme').addEventListener('click',()=>{

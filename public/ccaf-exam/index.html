@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CCA-F 한글 학습실</title>
-<meta name="description" content="Claude Certified Architect – Foundations 학습 경로 11개 코스를 한글 노트로 정리하고, 영한 대역 연습문제와 모의고사 239문항으로 이어지는 개인 학습 페이지.">
+<meta name="description" content="Claude Certified Architect – Foundations 학습 경로 11개 코스를 한글 노트로 정리하고, 영한 대역 연습문제와 모의고사 239문항으로 이어지는 개인 학습 페이지. 중점 항목부터 골라 볼 수 있다.">
 <meta name="robots" content="noindex,nofollow">
 <link rel="canonical" href="https://namojo.github.io/ccaf-exam/">
 <script>/* 예전 모의고사 링크(#q12, #s3, #import=…)는 모의고사 페이지로 보낸다 */(function(h){if(/^#(q\d+|s\d+|top|import=)/.test(h))location.replace("exam/"+h)})(location.hash)</script>
@@ -66,7 +66,11 @@ button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{o
 .lesson h3{font-size:18px}.lesson .sub{color:var(--mute);font-size:14px;margin-top:2px}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .tag{font-size:12.5px;padding:2px 8px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--mute)}
-.tag.weak{background:var(--coral);border-color:var(--coral);color:#fff;font-weight:600}
+.tag.f1{background:#b93220;border-color:#b93220;color:#fff;font-weight:600}
+.tag.f2{background:#f3c04f;border-color:#f3c04f;color:#3a2a00;font-weight:600}
+.tag.f3{background:transparent;border-color:var(--acc);color:var(--acc);font-weight:600}
+.tag.new{background:#00695a;border-color:#00695a;color:#fff;font-weight:600}
+a.tag{text-decoration:none}
 .tag.ok{background:var(--lime);border-color:var(--lime);color:#00463c}
 .lbody{padding:0 16px 18px;border-top:1px solid var(--line)}
 .gist{font-size:16.5px;font-weight:500;margin:14px 0}
@@ -80,6 +84,15 @@ table{border-collapse:collapse;width:100%;font-size:14.5px}th,td{border-bottom:1
 .box h4{margin:0 0 6px;font-size:15px}
 details.qa{border-top:1px solid var(--line);padding:8px 0}details.qa summary{cursor:pointer;font-weight:500;min-height:32px}
 .mark{margin-top:14px}
+/* focus */
+.fhead{font-size:clamp(20px,2.6vw,26px);margin:30px 0 4px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.fcard .fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin:14px 0}
+.fcard .fgrid>div{background:var(--card);border-radius:10px;padding:12px 16px}
+.fcard h4{margin:0 0 6px;font-size:15px}.fcard p{margin:0}
+.fcard .easy{border-left:4px solid var(--acc)}.fcard .why{border-left:4px solid var(--coral)}
+.go{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.go .btn{font-size:14.5px;text-align:left}
+button[aria-pressed=true]{background:var(--g);border-color:var(--g);color:#fff}
+.sel{font:16px inherit;font-family:inherit;min-height:44px;max-width:100%;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
 /* practice */
 .pq{border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0}
 .pq .head{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}
@@ -97,7 +110,7 @@ details.qa{border-top:1px solid var(--line);padding:8px 0}details.qa summary{cur
 .hide{display:none!important}
 footer{color:var(--mute);font-size:13.5px}
 @media(max-width:860px){.top,.layout{grid-template-columns:minmax(0,1fr)}aside .clist{position:static;flex-direction:row;overflow-x:auto;gap:6px;padding-bottom:6px}.ci{flex:none;width:210px;border:1px solid var(--line)}aside h3{display:none}}
-@media(max-width:640px){.bi{grid-template-columns:minmax(0,1fr)}.opt{grid-template-columns:2em minmax(0,1fr)}.opt .ko{grid-column:2}.drow{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 2.8em}}
+@media(max-width:640px){.fcard .fgrid{grid-template-columns:minmax(0,1fr)}.bi{grid-template-columns:minmax(0,1fr)}.opt{grid-template-columns:2em minmax(0,1fr)}.opt .ko{grid-column:2}.drow{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 2.8em}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
@@ -106,21 +119,23 @@ footer{color:var(--mute);font-size:13.5px}
   <div>
     <h1>CCA-F 재응시까지, 하나씩 한글로</h1>
     <p>Claude Certified Architect 경로의 11개 코스를 한글 노트로 정리했어요. 영상은 원래 레슨에서 보고, 노트와 점검 질문으로 복습한 뒤, 영한 대역 연습문제로 마무리합니다.</p>
-    <a class="cta" href="exam/">모의고사 239문항 풀러 가기 →</a> <a class="cta" href="exam2/">모의고사 2 (192문항) →</a>
+    <a class="cta" href="#focus">중점 항목부터 보기 →</a> <a class="cta" href="exam/">모의고사 239문항 풀러 가기 →</a> <a class="cta" href="exam2/">모의고사 2 (192문항) →</a>
     <div class="figs">
+      <div><b id="fN">–</b><span>최우선 항목</span></div>
       <div><b id="fL">98</b><span>레슨</span></div>
-      <div><b id="fW">–</b><span>약점 표시 레슨</span></div>
+      <div><b id="fW">–</b><span>중점 표시 레슨</span></div>
       <div><b id="fP">0%</b><span>내 진도</span></div>
     </div>
   </div>
   <div class="dom">
-    <h2>시험 도메인 비중과 약점</h2>
+    <h2>시험 도메인 비중과 중점</h2>
     <div id="domBars"></div>
-    <div class="legend"><i></i>약점으로 표시한 영역이 걸친 도메인</div>
+    <div class="legend"><i></i>최우선 항목이 있는 도메인</div>
   </div>
 </div></header>
 
 <nav class="tabs"><div class="in">
+  <a href="#focus" id="tFocus">중점 공부</a>
   <a href="#courses" id="tCourses">코스 학습</a>
   <a href="#practice" id="tPractice">연습문제 (영한 대역)</a>
   <a href="#samples" id="tSamples">가이드 샘플 문제 요약</a>
@@ -129,19 +144,35 @@ footer{color:var(--mute);font-size:13.5px}
 </div></nav>
 
 <main class="band"><div class="in">
-  <section id="vCourses" class="layout">
+  <section id="vFocus" class="hide">
+    <h2 style="font-size:clamp(26px,3.6vw,40px)">어디부터 볼까요</h2>
+    <p style="max-width:70ch">더 볼 항목을 세 단계로 나눴어요. 위에서부터 펼쳐 헷갈리는 이유와 쉬운 설명을 읽고, 바로 아래 문제로 확인하세요. 이해한 항목은 표시해 두면 남은 것만 볼 수 있어요.</p>
+    <div class="tools" id="fTools"></div>
+    <div id="flist"></div>
+    <div class="box" style="margin-top:28px"><h4>12월판 시험 가이드(1.2)에서 새로 볼 것</h4><ul>
+      <li>CI 실행 한도: <code>--max-turns</code>, <code>--max-budget-usd</code></li>
+      <li>기본 지시에 덧붙이기: <code>--append-system-prompt</code> (<code>--system-prompt</code>는 통째로 교체)</li>
+      <li>리뷰에만 쓰는 지시 파일 <code>REVIEW.md</code>, 권한 규칙과 훅</li>
+      <li>슬라이딩 윈도, 그리고 도구 정의도 컨텍스트를 차지한다는 점</li>
+      <li>종합 결과를 유형에 맞게: 재무는 표, 뉴스는 글, 기술 내용은 목록</li></ul>
+      <p class="hint">다섯 도메인과 비중은 그대로예요. 이 내용을 다룬 새 연습문제에는 '12월판' 표시가 있어요.</p></div>
+  </section>
+
+  <section id="vCourses" class="layout hide">
     <aside><div class="clist" id="clist"></div></aside>
     <div id="cmain"><p id="loading">코스 자료를 불러오는 중… <span id="lb"></span></p></div>
   </section>
 
   <section id="vPractice" class="hide">
-    <h2 style="font-size:clamp(26px,3.6vw,40px)">영한 대역 연습문제 40문항</h2>
-    <p style="max-width:70ch">시험 형식(시나리오 + 4지선다)에 맞춰 새로 만든 문제예요. 영어 원문과 한글을 나란히 두었고, 보기를 누르면 정답과 해설이 열립니다. 약점 영역 문제를 먼저 많이 넣었어요.</p>
+    <h2 style="font-size:clamp(26px,3.6vw,40px)">영한 대역 연습문제 <span id="pN">65</span>문항</h2>
+    <p style="max-width:70ch">시험 형식(시나리오 + 4지선다)에 맞춰 새로 만든 문제예요. 영어 원문과 한글을 나란히 두었고, 보기를 누르면 정답과 해설이 열립니다. '12월판' 표시가 있는 문제는 2026년 12월 시험 가이드(1.2)에 맞춰 새로 썼어요.</p>
     <div class="tools">
+      <label class="chk"><span>중점</span> <select id="pfc" class="sel"></select></label>
       <label class="chk"><span>영역</span>
         <select id="pf" style="font:16px inherit;font-family:inherit;min-height:44px;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)">
           <option value="">전체</option><option>멀티에이전트 설계</option><option>구조화 출력</option><option>Claude Code 운영</option><option value="기타">기타 영역</option>
         </select></label>
+      <label class="chk"><input type="checkbox" id="pNew"> 12월판만</label>
       <label class="chk"><input type="checkbox" id="pWrong"> 틀린 문제만</label>
       <span class="score" id="pScore"></span>
       <button id="pReset" type="button">기록 지우기</button>
@@ -158,7 +189,8 @@ footer{color:var(--mute);font-size:13.5px}
   <section id="vGuide" class="hide" style="max-width:74ch">
     <h2 style="font-size:clamp(26px,3.6vw,40px)">이렇게 공부하면 좋아요</h2>
     <ol>
-      <li><b>코스 순서대로</b> 왼쪽 목록에서 코스를 고르고, 레슨 카드를 펼쳐요. 빨간 <b>약점</b> 표시가 있는 레슨이 우선순위예요.</li>
+      <li><b>중점 공부</b>에서 시작해요. <span class="tag f1">최우선</span> <span class="tag f2">중점</span> <span class="tag f3">확인</span> 순서로 보고, 항목마다 이어진 레슨과 문제로 넘어가요.</li>
+      <li><b>코스</b>는 왼쪽 목록에서 고르고 레슨 카드를 펼쳐요. 같은 표시가 붙은 레슨이 먼저예요.</li>
       <li><b>영상 보기</b>: 사이트 안에는 영상을 넣을 수 없어서 버튼으로 원래 레슨을 열어요.
         <ul>
           <li>YouTube 영상: 플레이어의 자막(CC) → 설정 → 자막 → 자동 번역 → 한국어. 원본 자막이 자동 생성이라 번역 품질은 보통이에요.</li>
@@ -166,7 +198,7 @@ footer{color:var(--mute);font-size:13.5px}
           <li>Skilljar 레슨은 파트너 계정으로 로그인한 브라우저에서 열려요.</li>
         </ul></li>
       <li><b>노트로 복습</b>: 레슨 요약 → 본문 노트 → 핵심 용어 → 시험 포인트 → 스스로 점검 질문 순서로 읽어요. 다 보면 '학습 완료'를 체크하세요. 진도는 이 브라우저에만 저장돼요.</li>
-      <li><b>연습문제</b>로 마무리: 영역별로 풀고, '틀린 문제만'으로 다시 풀어요.</li>
+      <li><b>연습문제</b>로 마무리: 중점 항목이나 영역별로 풀고, '틀린 문제만'으로 다시 풀어요. 모의고사 두 개도 '중점' 필터로 골라 풀 수 있어요.</li>
     </ol>
     <p class="hint">노트는 강의 원문을 그대로 옮기지 않고 한글로 다시 풀어 쓴 학습용 정리예요. 레슨에 없는 시험 관점 보충은 노트 안에 '보충' 또는 '시험 관점'으로 표시돼 있어요. 숫자나 날짜처럼 바뀔 수 있는 내용은 원래 레슨을 기준으로 확인하세요.</p>
   </section>
@@ -174,15 +206,23 @@ footer{color:var(--mute);font-size:13.5px}
 
 <footer class="band"><div class="in">개인 학습용 페이지 · 코스 자료 출처: Anthropic 파트너 아카데미의 Claude Architect 학습 경로와 공식 Exam Guide · 진도와 풀이 기록은 이 브라우저에만 저장돼요.<br><a href="exam/">모의고사 239문항</a> · <a href="exam2/">모의고사 2 (192문항)</a> · <a href="/">엔지니어를 위한 이야기 공장</a> · <a href="https://github.com/namojo" rel="noopener">GitHub</a></div></footer>
 
+<script src="focus.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https:\/\/[a-z0-9.-]+\//i.test(u||'')?u:'#';
-const DOM=[[1,'Agentic Architecture & Orchestration','에이전트 아키텍처·오케스트레이션',27,true],[2,'Tool Design & MCP Integration','도구 설계·MCP 통합',18,false],[3,'Claude Code Configuration & Workflows','Claude Code 설정·워크플로',20,true],[4,'Prompt Engineering & Structured Output','프롬프트·구조화 출력',20,true],[5,'Context Management & Reliability','컨텍스트 관리·신뢰성',15,false]];
+const DOM=[[1,'Agentic Architecture & Orchestration','에이전트 아키텍처·오케스트레이션',27],[2,'Tool Design & MCP Integration','도구 설계·MCP 통합',18],[3,'Claude Code Configuration & Workflows','Claude Code 설정·워크플로',20],[4,'Prompt Engineering & Structured Output','프롬프트·구조화 출력',20],[5,'Context Management & Reliability','컨텍스트 관리·신뢰성',15]];
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-let done=store.get('ccafk_done',{}), ans=store.get('ccafk_ans',{});
-let C=[],P=null,cur=null,weakOnly=false,q='';
+let done=store.get('ccafk_done',{}), ans=store.get('ccafk_ans',{}), fdone=store.get('ccafk_focus',{});
+const F=window.CCAF_FOCUS||[],LV={1:'최우선',2:'중점',3:'확인'},FID=Object.fromEntries(F.map(f=>[f.id,f]));
+const by=k=>{const m={};F.forEach(f=>f[k].forEach(x=>(m[x]=m[x]||[]).push(f)));return m};
+const FL=by('ls'),FP=by('p'),FS=by('s');
+const lvOf=a=>a&&a.length?Math.min(...a.map(f=>f.lv)):0;
+const ftags=a=>(a||[]).map(f=>`<a class="tag f${f.lv}" href="#f-${f.id}">${LV[f.lv]} · ${esc(f.t)}</a>`).join('');
+let C=[],P=null,cur=null,focusOnly=false,q='',fLv=0,fLeft=false;
+$('#fN').textContent=F.filter(f=>f.lv===1).length;
+DOM.forEach(d=>d[4]=F.some(f=>f.d===d[0]&&f.lv===1));
 
 $('#domBars').innerHTML=DOM.map(d=>`<div class="drow"><div>D${d[0]} ${esc(d[2])}<small>${esc(d[1])}</small></div><div class="bar"><${d[4]?'em':'i'} style="width:${d[3]/27*100}%"></${d[4]?'em':'i'}></div><div>${d[3]}%</div></div>`).join('');
 
@@ -214,8 +254,8 @@ function renderList(){
   let h='',g='';
   C.forEach(c=>{
     if(c.group!==g){g=c.group;h+=`<h3>${g==='core'?'공통 기초 (Core)':'아키텍트 역할 (Role)'}</h3>`}
-    const [d,n]=stats(c),w=c.lessons.filter(l=>l.weak).length;
-    h+=`<a class="ci${cur===c.slug?' on':''}" href="#c-${esc(c.slug)}"><span class="no">${c.n}</span><span><span class="t">${esc(c.title_ko)}</span><span class="m">${d}/${n} 완료${w?` · 약점 ${w}`:''}</span><span class="prog"><i style="width:${n?d/n*100:0}%"></i></span></span></a>`;
+    const [d,n]=stats(c),w=c.lessons.filter((l,i)=>FL[key(c,i)]).length;
+    h+=`<a class="ci${cur===c.slug?' on':''}" href="#c-${esc(c.slug)}"><span class="no">${c.n}</span><span><span class="t">${esc(c.title_ko)}</span><span class="m">${d}/${n} 완료${w?` · 중점 ${w}`:''}</span><span class="prog"><i style="width:${n?d/n*100:0}%"></i></span></span></a>`;
   });
   $('#clist').innerHTML=h;
   let all=0,dn=0;C.forEach(c=>{const s=stats(c);dn+=s[0];all+=s[1]});
@@ -224,7 +264,7 @@ function renderList(){
 function lessonHTML(c,l,i){
   const k=key(c,i),isDone=!!done[k];
   const tags=[];
-  if(l.weak)tags.push('<span class="tag weak">약점</span>');
+  const fs=FL[k],lv=lvOf(fs);if(lv)tags.push(`<span class="tag f${lv}">${LV[lv]}</span>`);
   if(l.type==='quiz')tags.push('<span class="tag">퀴즈</span>');else if(l.type==='survey')tags.push('<span class="tag">설문</span>');else if(l.type==='interactive')tags.push('<span class="tag">실습</span>');
   (l.domains||[]).forEach(d=>tags.push(`<span class="tag">D${+d}</span>`));
   if(l.minutes)tags.push(`<span class="tag">${+l.minutes}분</span>`);
@@ -238,7 +278,7 @@ function lessonHTML(c,l,i){
   return `<details class="lesson${isDone?' done':''}" data-i="${i}"><summary><span class="idx">${i+1}</span><span><h3>${esc(l.title_ko)}</h3><div class="sub">${esc(l.title_en)}</div><div class="tags">${tags.join('')}</div></span></summary>
   <div class="lbody">
     ${l.summary_ko?`<p class="gist">${inline(l.summary_ko)}</p>`:''}
-    ${l.weak?`<div class="weakbox"><b>약점 연결</b> · ${esc(l.weak_reason)}</div>`:''}
+    ${fs?`<div class="weakbox"><b>중점 항목과 연결</b><div class="tags">${ftags(fs)}</div></div>`:''}
     <div class="watch">${vids}<a class="btn" href="${esc(safeUrl(l.url))}">원래 레슨 열기</a></div>${jw}
     <div class="notes">${md(l.notes_md)}</div>
     ${terms}${ep}${cq}
@@ -248,24 +288,47 @@ function lessonHTML(c,l,i){
 function renderCourse(slug){
   const c=C.find(x=>x.slug===slug)||C[0];cur=c.slug;
   const [d,n]=stats(c);
-  const items=c.lessons.map((l,i)=>[l,i]).filter(([l])=>(!weakOnly||l.weak)&&(!q||JSON.stringify(l).toLowerCase().includes(q)));
+  const items=c.lessons.map((l,i)=>[l,i]).filter(([l,i])=>(!focusOnly||FL[key(c,i)])&&(!q||JSON.stringify(l).toLowerCase().includes(q)));
   $('#cmain').innerHTML=`<div class="chead"><h2>${c.n}. ${esc(c.title_ko)}</h2><div class="en">${esc(c.title_en)} · ${d}/${n} 완료 · <a href="${esc(safeUrl(c.course_url))}">원래 코스 열기</a></div><p>${inline(c.overview_ko)}</p></div>
-  <div class="tools"><input type="search" id="q" placeholder="이 코스에서 검색 (예: tool_choice, plan mode)" value="${esc(q)}"><label class="chk"><input type="checkbox" id="wo" ${weakOnly?'checked':''}> 약점 레슨만</label><button type="button" id="openAll">모두 펼치기</button></div>
+  <div class="tools"><input type="search" id="q" placeholder="이 코스에서 검색 (예: tool_choice, plan mode)" value="${esc(q)}"><label class="chk"><input type="checkbox" id="wo" ${focusOnly?'checked':''}> 중점 레슨만</label><button type="button" id="openAll">모두 펼치기</button></div>
   <div id="lessons">${items.map(([l,i])=>lessonHTML(c,l,i)).join('')||'<p>조건에 맞는 레슨이 없어요.</p>'}</div>`;
   $('#q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();clearTimeout(window.__qt);window.__qt=setTimeout(()=>{renderCourse(cur);const el=$('#q');el.focus();el.setSelectionRange(el.value.length,el.value.length)},250)});
-  $('#wo').addEventListener('change',e=>{weakOnly=e.target.checked;renderCourse(cur)});
+  $('#wo').addEventListener('change',e=>{focusOnly=e.target.checked;renderCourse(cur)});
   $('#openAll').addEventListener('click',()=>document.querySelectorAll('#lessons details.lesson').forEach(x=>x.open=true));
   renderList();
 }
 document.addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.k;if(!k)return;if(e.target.checked)done[k]=1;else delete done[k];store.set('ccafk_done',done);const det=e.target.closest('details.lesson');det.classList.toggle('done',e.target.checked);renderList()});
 
+function focusCard(f){
+  const L=f.ls.map(k=>{const [sl,i]=k.split('#'),c=C.find(x=>x.slug===sl),l=c&&c.lessons[+i];return l?`<a class="btn" href="#l-${esc(sl)}--${+i}">${esc(l.title_ko)}</a>`:''}).join('');
+  return `<details class="lesson fcard${fdone[f.id]?' done':''}" id="f-${f.id}"><summary><span class="idx">${F.indexOf(f)+1}</span><span><h3>${esc(f.t)}</h3><div class="sub">${esc(f.en)}</div><div class="tags"><span class="tag f${f.lv}">${LV[f.lv]}</span><span class="tag">${esc(f.g)}</span><span class="tag">과제 ${esc(f.ref)}</span>${fdone[f.id]?'<span class="tag ok">이해함</span>':''}</div></span></summary>
+  <div class="lbody"><div class="fgrid"><div class="why"><h4>헷갈리는 이유</h4><p>${inline(f.why)}</p></div><div class="easy"><h4>쉽게 이해하기</h4><p>${inline(f.easy)}</p></div></div>
+  <div class="notes"><h2>요점</h2><ul>${f.key.map(x=>`<li>${inline(x)}</li>`).join('')}</ul></div>
+  <div class="weakbox"><b>자주 나오는 함정</b> · ${inline(f.trap)}</div>
+  <div class="box"><h4>이어서 풀기</h4><div class="go"><a class="btn" href="#practice-${f.id}">연습문제 ${f.p.length}문항</a>${f.e1.length?`<a class="btn" href="exam/?focus=${f.id}">모의고사 1에서 ${f.e1.length}문항</a>`:''}${f.e2.length?`<a class="btn" href="exam2/?focus=${f.id}">모의고사 2에서 ${f.e2.length}문항</a>`:''}</div></div>
+  ${L?`<div class="box"><h4>관련 레슨</h4><div class="go">${L}</div></div>`:'<p class="hint">이 항목을 바로 다룬 레슨은 없어요. 위 요점과 문제로 공부하세요.</p>'}
+  <label class="chk mark"><input type="checkbox" data-f="${f.id}" ${fdone[f.id]?'checked':''}> 이해했어요</label></div></details>`;
+}
+function renderFocus(open){
+  const n=l=>F.filter(f=>!l||f.lv===l).length,b=(v,t)=>`<button type="button" data-lv="${v}" aria-pressed="${fLv===v}">${t} ${n(v)}</button>`;
+  $('#fTools').innerHTML=b(0,'전체')+b(1,'최우선')+b(2,'중점')+b(3,'확인')+`<label class="chk"><input type="checkbox" id="fLeft" ${fLeft?'checked':''}> 남은 것만</label><span class="score">이해함 ${F.filter(f=>fdone[f.id]).length}/${F.length}</span>`;
+  const opened=new Set([...document.querySelectorAll('#flist details[open]')].map(x=>x.id));if(open)opened.add('f-'+open);
+  const show=F.filter(f=>(!fLv||f.lv===fLv)&&(!fLeft||!fdone[f.id]));
+  $('#flist').innerHTML=[1,2,3].map(l=>{const a=show.filter(f=>f.lv===l);return a.length?`<h3 class="fhead"><span class="tag f${l}">${LV[l]}</span>${{1:'여기부터 보세요',2:'그다음에 보세요',3:'가볍게 확인하세요'}[l]}</h3>`+a.map(focusCard).join(''):''}).join('')||'<p>남은 항목이 없어요.</p>';
+  opened.forEach(id=>{const e=document.getElementById(id);if(e)e.open=true});
+}
+$('#fTools').addEventListener('click',e=>{const b=e.target.closest('[data-lv]');if(b){fLv=+b.dataset.lv;renderFocus()}});
+$('#fTools').addEventListener('change',e=>{if(e.target.id==='fLeft'){fLeft=e.target.checked;renderFocus()}});
+$('#flist').addEventListener('change',e=>{const id=e.target.dataset.f;if(!id)return;if(e.target.checked)fdone[id]=1;else delete fdone[id];store.set('ccafk_focus',fdone);renderFocus()});
+$('#pfc').innerHTML='<option value="">전체</option><option value="any">중점 항목 모두</option>'+F.map(f=>`<option value="${f.id}">${LV[f.lv]} · ${esc(f.t)}</option>`).join('');
+
 function renderPractice(){
   if(!P){$('#plist').textContent='연습문제를 불러오는 중…';return}
-  const f=$('#pf').value,wo=$('#pWrong').checked;
-  const Q=P.questions.filter(x=>(!f||(f==='기타'?!x.weak_area:x.weak_area===f))&&(!wo||(ans[x.id]&&ans[x.id]!==x.answer)));
+  const f=$('#pf').value,wo=$('#pWrong').checked,fc=$('#pfc').value,nw=$('#pNew').checked;$('#pN').textContent=P.questions.length;
+  const Q=P.questions.filter(x=>(!fc||(fc==='any'?FP[x.id]:(FID[fc]&&FID[fc].p.includes(x.id))))&&(!nw||x.new)&&(!f||(f==='기타'?!x.weak_area:x.weak_area===f))&&(!wo||(ans[x.id]&&ans[x.id]!==x.answer)));
   $('#plist').innerHTML=Q.map(x=>{
     const a=ans[x.id];
-    return `<div class="pq" data-id="${esc(x.id)}"><div class="head"><b>${esc(x.id)}</b><span class="tag">D${+x.domain}</span>${x.weak_area?`<span class="tag weak">${esc(x.weak_area)}</span>`:''}<span class="tag">${esc(x.scenario_ko)} · ${esc(x.scenario_en)}</span></div>
+    return `<div class="pq" data-id="${esc(x.id)}"><div class="head"><b>${esc(x.id)}</b><span class="tag">D${+x.domain}</span>${x.new?'<span class="tag new">12월판</span>':''}${x.weak_area?`<span class="tag">${esc(x.weak_area)}</span>`:''}<span class="tag">${esc(x.scenario_ko)} · ${esc(x.scenario_en)}</span>${ftags(FP[x.id])}</div>
     <div class="bi"><div><div class="lang">English</div><p>${esc(x.stem_en)}</p></div><div><div class="lang">한국어</div><p>${esc(x.stem_ko)}</p></div></div>
     <div class="opts">${x.options.map(o=>`<button type="button" class="opt${a?(o.key===x.answer?' right':(o.key===a?' wrong':'')):''}" data-q="${esc(x.id)}" data-k="${esc(o.key)}"><span class="k">${esc(o.key)}</span><span>${esc(o.en)}</span><span class="ko">${esc(o.ko)}</span></button>`).join('')}</div>
     <details class="qa" ${a?'open':''}><summary>${a?(a===x.answer?'정답이에요':'정답은 '+esc(x.answer))+' · 해설 보기':'정답과 해설 보기'}</summary>
@@ -276,22 +339,25 @@ function renderPractice(){
   $('#pScore').textContent=`푼 문제 ${tried.length}/${P.questions.length} · 맞힘 ${right.length}`;
 }
 $('#plist').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;const id=b.dataset.q;if(ans[id])return;ans[id]=b.dataset.k;store.set('ccafk_ans',ans);const y=window.scrollY;renderPractice();window.scrollTo(0,y)});
-$('#pf').addEventListener('change',renderPractice);$('#pWrong').addEventListener('change',renderPractice);
+$('#pf').addEventListener('change',renderPractice);$('#pfc').addEventListener('change',renderPractice);$('#pNew').addEventListener('change',renderPractice);$('#pWrong').addEventListener('change',renderPractice);
 $('#pReset').addEventListener('click',()=>{if(!$('#pReset').dataset.c){$('#pReset').dataset.c=1;$('#pReset').textContent='한 번 더 누르면 지워져요';return}ans={};store.set('ccafk_ans',ans);delete $('#pReset').dataset.c;$('#pReset').textContent='기록 지우기';renderPractice()});
 function renderSamples(){
   if(!P)return;
-  $('#slist').innerHTML=P.guide_samples.map(s=>`<div class="sample"><div class="tags" style="margin:0 0 6px"><b style="font:700 16px 'Inter Tight',sans-serif;margin-right:6px">샘플 ${+s.n}</b><span class="tag">D${+s.domain}</span><span class="tag">${esc(s.scenario_ko)} · ${esc(s.scenario_en)}</span></div><p>${inline(s.summary_ko)}</p><details class="qa"><summary>정답과 원리</summary><p><b>정답 ${esc(s.answer)}</b> · ${inline(s.principle_ko)}</p></details></div>`).join('');
+  $('#slist').innerHTML=P.guide_samples.map(s=>`<div class="sample"><div class="tags" style="margin:0 0 6px"><b style="font:700 16px 'Inter Tight',sans-serif;margin-right:6px">샘플 ${+s.n}</b><span class="tag">D${+s.domain}</span><span class="tag">${esc(s.scenario_ko)} · ${esc(s.scenario_en)}</span>${ftags(FS[s.n])}</div><p>${inline(s.summary_ko)}</p><details class="qa"><summary>정답과 원리</summary><p><b>정답 ${esc(s.answer)}</b> · ${inline(s.principle_ko)}</p></details></div>`).join('');
 }
 
 function route(){
-  const h=location.hash.slice(1)||'courses';
-  const v=h==='practice'?'Practice':h==='samples'?'Samples':h==='guide'?'Guide':'Courses';
-  ['Courses','Practice','Samples','Guide'].forEach(x=>{$('#v'+x).classList.toggle('hide',x!==v);$('#t'+x).classList.toggle('on',x===v)});
+  let h=location.hash.slice(1)||'focus',m;
+  if(m=h.match(/^practice-(\w+)$/)){$('#pfc').value=FID[m[1]]?m[1]:'';$('#pf').value='';$('#pWrong').checked=$('#pNew').checked=false;h='practice'}
+  const v=h==='practice'?'Practice':h==='samples'?'Samples':h==='guide'?'Guide':(h==='focus'||h.startsWith('f-'))?'Focus':'Courses';
+  ['Focus','Courses','Practice','Samples','Guide'].forEach(x=>{$('#v'+x).classList.toggle('hide',x!==v);$('#t'+x).classList.toggle('on',x===v)});
+  if(v==='Focus'){const id=h.startsWith('f-')?h.slice(2):'';if(id&&FID[id]){fLv=0;fLeft=false}renderFocus(id)}
+  if(v==='Courses'&&C.length&&(m=h.match(/^l-(.+)--(\d+)$/))){q='';focusOnly=false;renderCourse(m[1]);const e=document.querySelector(`#lessons details[data-i="${m[2]}"]`);if(e){e.open=true;e.scrollIntoView()}return}
   if(v==='Courses'&&C.length){const s=h.startsWith('c-')?h.slice(2):(cur||C[0].slug);if(s!==cur||!$('#lessons')){q='';renderCourse(s)}}
   if(v==='Practice')renderPractice();
   if(v==='Samples')renderSamples();
 }
-window.addEventListener('hashchange',()=>{route();if(location.hash.startsWith('#c-'))$('#vCourses').scrollIntoView()});
+window.addEventListener('hashchange',()=>{route();const h=location.hash;if(h.startsWith('#c-'))$('#vCourses').scrollIntoView();else if(h.startsWith('#practice'))$('#vPractice').scrollIntoView();else if(h==='#focus')$('#vFocus').scrollIntoView();else if(h.startsWith('#f-')){const e=document.getElementById(h.slice(1));e&&e.scrollIntoView()}});
 
 async function load(url,onp){
   const r=await fetch(url);const rd=r.body.getReader();let n=0,parts=[];
@@ -299,7 +365,7 @@ async function load(url,onp){
   return JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()));
 }
 load('courses.json',n=>{$('#lb').textContent=Math.round(n/1024)+' KB'}).then(d=>{
-  C=d;$('#fL').textContent=C.reduce((a,c)=>a+c.lessons.length,0);$('#fW').textContent=C.reduce((a,c)=>a+c.lessons.filter(l=>l.weak).length,0);
+  C=d;$('#fL').textContent=C.reduce((a,c)=>a+c.lessons.length,0);$('#fW').textContent=Object.keys(FL).length;
   route();
 }).catch(()=>{$('#cmain').innerHTML='<p>코스 자료를 불러오지 못했어요. 페이지를 새로고침해 보세요.</p>'});
 load('practice.json').then(d=>{P=d;route()}).catch(()=>{$('#plist').textContent='연습문제를 불러오지 못했어요.'});
