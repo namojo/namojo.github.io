@@ -252,3 +252,4 @@
 | inline/adoptium-temurin-signing-key-layers-dc.jpg | 서버 랙이 늘어선 데이터센터 통로, 본문 삽입 | Pexels — Brett Sayles | — |
 | covers/ny-data-center-act-rate-class-cost-allocation.jpg | 고압 변전소 | Pexels — Robert So | — |
 | inline/ny-data-center-act-rate-class-cost-allocation-meters.jpg | 벽에 나란히 붙은 전력량계, 본문 삽입 | Pexels — Connor Scott McManus | — |
+| covers/fender-agents-md-first-person-instructions.jpg | 악기점 벽에 가격표를 달고 걸린 일렉트릭 기타들 | Pexels, Stephen Niemeier | — |
