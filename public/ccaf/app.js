@@ -1,4 +1,4 @@
-/* CCA-F 분야별 학습: 해시 라우팅 단일 페이지. 데이터는 data/*.json, 시험 안내는 exam.js */
+/* CCAF 자격 학습: 해시 라우팅 단일 페이지. 데이터는 data/*.json, 시험 안내는 exam.js */
 (()=>{
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const main=$('#main'), E=window.CCAF_EXAM, LET='ABCDE';
@@ -29,7 +29,7 @@ function home(){
   main.innerHTML=`
   <section class="hero"><div class="wrap two">
     <div><h1>Claude 아키텍트 시험,<br>분야별로 준비합니다</h1>
-      <p class="lead">Claude Certified Architect – Foundations(CCA-F)의 시험 안내, 출제 항목 30개 학습 가이드, 연습문제 ${all}개를 한곳에 모았습니다. 모든 문제는 한글, 영어, 해설로 되어 있습니다.</p>
+      <p class="lead">Claude Certified Architect – Foundations(CCAF)의 시험 안내, 출제 항목 30개 학습 가이드, 연습문제 ${all}개를 한곳에 모았습니다. 모든 문제는 한글, 영어, 해설로 되어 있습니다.</p>
       <p class="go"><a class="btn pri" href="${s.n?'#/practice':'#/study/1.1'}">${s.n?'이어서 문제 풀기':'1분야부터 시작하기'}</a><a class="btn" href="#/exam">시험 안내 먼저 보기</a></p>
       ${s.n?`<p class="mute">지금까지 ${s.n}문항을 풀어 ${s.ok}문항을 맞혔습니다.</p>`:''}
     </div>${omr()}
@@ -246,11 +246,13 @@ async function route(first){
     G??=await get('guide');if(my!==seq)return;
     if(!(p==='courses'&&b))scrollTo(0,0);
     await ({exam,study:()=>study(a),practice:()=>practice(a,b),q:()=>one(a),mock,courses:()=>courses(a,b)}[p]||home)();
-    const h=$('h1',main);document.title=(p&&h?h.textContent.trim()+' | ':'')+'CCA-F 분야별 학습';
+    const h=$('h1',main);document.title=(p&&h?h.textContent.trim()+' | ':'')+'CCAF 자격 학습';
     if(first!==true)main.focus({preventScroll:true});
   }catch(e){console.error(e);main.innerHTML='<div class="wrap page"><h1>자료를 불러오지 못했습니다</h1><p>인터넷 연결을 확인하고 새로고침해 주세요.</p></div>'}
 }
 addEventListener('hashchange',route);
-$('#theme').onclick=()=>{const r=document.documentElement,d=r.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');r.dataset.theme=d==='dark'?'light':'dark';try{localStorage.setItem('ccaf-theme',r.dataset.theme)}catch(e){}};
+// 고른 화면이 시스템 설정과 같아지면 저장을 지워 다시 시스템 설정을 따라간다
+$('#theme').onclick=()=>{const r=document.documentElement,sys=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light',n=(r.dataset.theme||sys)==='dark'?'light':'dark';
+  if(n===sys)delete r.dataset.theme;else r.dataset.theme=n;try{localStorage.removeItem('ccaf-theme');n===sys?localStorage.removeItem('ccaf-look'):localStorage.setItem('ccaf-look',n)}catch(e){}};
 route(true);
 })();
