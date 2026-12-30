@@ -20,8 +20,12 @@ pre{background:var(--soft);border:1px solid var(--line);border-radius:8px;paddin
 .scroll{overflow-x:auto;margin:0 0 14px}
 
 .bar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
-.bar .wrap{display:flex;align-items:center;gap:20px;min-height:60px}
+.bar .wrap{display:flex;align-items:center;gap:14px;min-height:60px}
 .logo{display:flex;align-items:center;gap:9px;font-weight:700;text-decoration:none;white-space:nowrap}.logo i{width:26px;height:14px;border-radius:7px;background:var(--fill)}
+.sw{display:inline-flex;align-items:center;gap:2px;padding:2px;border:1.5px solid var(--line);border-radius:16px;background:var(--soft);flex:none}
+.sw a{font:600 12.5px var(--mono);padding:4px 9px;border-radius:12px;text-decoration:none;color:var(--mute);line-height:1.2;white-space:nowrap}
+.sw a:hover{color:var(--ink)}
+.sw a[aria-current]{background:var(--fill);color:var(--onfill)}
 .bar nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 .bar nav a{flex:none;padding:0 12px;min-height:44px;display:flex;align-items:center;text-decoration:none;white-space:nowrap;font-weight:500;color:var(--mute);border-bottom:3px solid transparent}
 .bar nav a:hover{color:var(--ink)}.bar nav a[aria-current]{color:var(--ink);font-weight:600;border-color:var(--ac)}
